@@ -3,24 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Visa</title>
+  <title>Visa Page</title>
   <style>
     body {
       margin: 0;
+      padding: 0;
+      background: white; /* pure white background */
+    }
+    .container {
       display: flex;
       justify-content: center;
       align-items: center;
-      height: 100vh;
-      background: #000;
+      min-height: 100vh;
     }
     img {
       width: 100%;
       height: auto;
-      max-width: 600px; /* optional limit for big screens */
+      max-width: 800px; /* adjust according to your visa image */
+      display: block;
     }
   </style>
 </head>
 <body>
-  <img src="visa.jpg" alt="Visa" />
+  <div class="container">
+    <img src="visa.jpg" alt="Visa Document" />
+  </div>
 </body>
 </html>
+
+
